@@ -1,0 +1,41 @@
+[project]
+name = "research-taste-agent"
+version = "0.1.0"
+description = "Corpus-first research taste tutor with source grounding and teaching guardrails."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4",
+  "httpx",
+  "openai",
+  "openai-agents",
+  "pydantic>=2",
+  "pypdf",
+  "rich",
+  "typer",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "pytest-asyncio",
+  "ruff",
+]
+
+[project.scripts]
+rta = "research_taste_agent.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

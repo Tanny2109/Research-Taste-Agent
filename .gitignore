@@ -1,6 +1,7 @@
 # Dependencies
 node_modules/
 .pnpm-store/
+.venv/
 
 # Build outputs
 dist/
@@ -22,6 +23,14 @@ Thumbs.db
 .env.local
 .env.*.local
 
+# Local app data
+.rta/
+
 # Logs
 *.log
 npm-debug.log*
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+__pycache__/
