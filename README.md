@@ -25,6 +25,16 @@ uv run rta ingest-url --workspace demo --url file://$(pwd)/tests/fixtures/sample
 uv run rta ask --workspace demo "What evidence in my corpus supports the result?"
 ```
 
+## Local Chat UI
+
+```bash
+./dev.sh
+```
+
+Then open `http://127.0.0.1:7860`.
+
+The UI lets you upload multiple PDFs, indexes them into the local `.rta/` workspace, and chats over the indexed corpus. If `OPENAI_API_KEY` is present in `.env`, chat answers use `RTA_MODEL`; otherwise the app uses the deterministic grounded fallback.
+
 ## Review Gate
 
 Before adding UI, hosted deployment, live web search, hidden specialist agents, or autonomous literature discovery, run:

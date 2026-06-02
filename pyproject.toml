@@ -6,11 +6,13 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
   "beautifulsoup4",
+  "gradio",
   "httpx",
   "openai",
   "openai-agents",
   "pydantic>=2",
   "pypdf",
+  "python-dotenv",
   "rich",
   "typer",
 ]
